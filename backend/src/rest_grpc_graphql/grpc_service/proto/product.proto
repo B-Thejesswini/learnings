@@ -1,0 +1,19 @@
+syntax = "proto3";
+
+package product;
+
+// Mirrors REST GET /products/get-product/{id} and the GraphQL getProduct
+// query - same underlying ProductService, different wire format.
+service ProductService {
+  rpc GetProduct (GetProductRequest) returns (GetProductResponse);
+}
+
+message GetProductRequest {
+  string product_id = 1;
+}
+
+message GetProductResponse {
+  string id = 1;
+  string name = 2;
+  double cost = 3;
+}

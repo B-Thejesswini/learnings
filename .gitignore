@@ -1,0 +1,302 @@
+# ============================================================
+# OS / IDE
+# ============================================================
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.stackdump
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Linux
+*~
+
+# VS Code
+.vscode/
+!.vscode/settings.json
+!.vscode/extensions.json
+!.vscode/launch.json
+!.vscode/tasks.json
+
+# JetBrains
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Visual Studio
+.vs/
+
+# ============================================================
+# Environment / Secrets
+# ============================================================
+
+# Environment files
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+
+# Local secrets / credentials
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+credentials.json
+secrets.json
+
+# ============================================================
+# Python - backend/
+# ============================================================
+
+# Python bytecode / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Python compiled extensions
+*.so
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+MANIFEST
+
+# Wheels
+*.whl
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Pip
+pip-wheel-metadata/
+pip-log.txt
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Coverage
+.coverage
+.coverage.*
+htmlcov/
+.pytest_cache/
+.tox/
+.nox/
+
+# Test / benchmark caches
+.hypothesis/
+
+# Type checkers
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+.pytype/
+
+# Ruff
+.ruff_cache/
+
+# Pylint
+.pylint.d/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python tooling
+.pytest_cache/
+.pyright/
+
+# Hatch
+.hatch/
+
+# Poetry
+poetry.lock
+
+# PDM
+.pdm.toml
+.pdm-python
+__pypackages__/
+
+# uv
+# Keep uv.lock if this is an application.
+# Uncomment if you specifically don't want it:
+# uv.lock
+
+# ============================================================
+# Python backend - common local files
+# ============================================================
+
+backend/.cache/
+backend/logs/
+backend/*.log
+backend/log/
+backend/tmp/
+backend/temp/
+
+# SQLite / local databases
+backend/*.db
+backend/*.sqlite
+backend/*.sqlite3
+
+# Uploaded/generated files
+backend/uploads/
+backend/media/
+backend/staticfiles/
+
+# ============================================================
+# Node / React - frontend/
+# ============================================================
+
+# Dependencies
+node_modules/
+
+# Package manager logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Package manager state
+.npm/
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions
+.pnpm-store/
+
+# ============================================================
+# React / Vite
+# ============================================================
+
+# Vite
+frontend/.vite/
+frontend/vite.config.*.timestamp-*
+
+# Build output
+frontend/dist/
+frontend/build/
+
+# React / Next / other common frontend output
+.next/
+out/
+.nuxt/
+.output/
+.svelte-kit/
+
+# ============================================================
+# TypeScript
+# ============================================================
+
+*.tsbuildinfo
+
+# TypeScript incremental build info
+frontend/*.tsbuildinfo
+
+# ============================================================
+# Testing
+# ============================================================
+
+# Jest
+coverage/
+
+# Playwright
+frontend/playwright-report/
+frontend/test-results/
+frontend/blob-report/
+frontend/playwright/.cache/
+
+# Cypress
+frontend/cypress/videos/
+frontend/cypress/screenshots/
+frontend/cypress/downloads/
+
+# ============================================================
+# Electron (if applicable)
+# ============================================================
+
+# Electron Forge
+frontend/out/
+frontend/.vite/
+
+# Electron Builder
+frontend/release/
+frontend/electron-builder.yml
+
+# ============================================================
+# Logs
+# ============================================================
+
+*.log
+logs/
+
+# ============================================================
+# Temporary files
+# ============================================================
+
+*.tmp
+*.temp
+*.swp
+*.swo
+*.bak
+*.orig
+
+# ============================================================
+# Local configuration
+# ============================================================
+
+# Local development overrides
+docker-compose.override.yml
+
+# Local configuration files
+*.local
+*.local.json
+
+# ============================================================
+# Docker
+# ============================================================
+
+# Docker override files
+docker-compose.override.yaml
+
+# Docker local environment
+.docker/
+
+# ============================================================
+# Database / migration temporary files
+# ============================================================
+
+# Don't ignore Alembic migrations themselves!
+# backend/alembic/ should remain tracked.
+
+# Local database dumps
+*.sql.gz
+*.dump
+*.bak.sql
+
+# ============================================================
+# Misc
+# ============================================================
+
+# Generated documentation
+*.html~
